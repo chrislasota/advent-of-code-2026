@@ -2,7 +2,7 @@
 # Day 1 (Dec 1st)
 # Part 2
 
-def main()-> (int, int):
+def main()-> int:
     id_values = []
     id_counts = []
     with open("input_day_01.txt", mode="r") as input_file:
