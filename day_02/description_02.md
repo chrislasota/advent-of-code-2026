@@ -79,3 +79,5 @@ Use the Elves' trick to rearrange the instructions in the program. Starting at a
 Answer: `5683`
 
 That's the right answer! You are ***one gold star*** closer to collecting the present supplies.
+
+You have completed Day 2!
