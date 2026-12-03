@@ -9,7 +9,6 @@ def main()-> int:
         for line in input_file:
             row = line.rstrip()
             grid.append(list(row))
-            print(row)
 
     grid_columns = len(grid[0])
     grid_rows = len(grid)
