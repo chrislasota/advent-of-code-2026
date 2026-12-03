@@ -87,4 +87,6 @@ This map contains 30 squares:
 ```
 Analyze your map of all the trees in the area. ***How many squares does the map contain?***
 
-Answer:
+Answer: `371`
+
+That's the right answer! You are *one gold star* closer to collecting the present supplies.
