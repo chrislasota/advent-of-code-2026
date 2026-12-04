@@ -51,4 +51,4 @@ def main()-> int:
 
 
 if __name__ == "__main__":
-    print(f"The number of squares in part one is : {main()}")
+    print(f"The number of squares in part two is : {main()}")
