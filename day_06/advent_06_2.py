@@ -112,13 +112,6 @@ def flip_grid_vertically(light_grid: list) -> list:
     return new_grid
 
 
-def print_grid(light_grid: list) -> None:
-    width = len(light_grid[0])
-    for row in range(width):
-        print(light_grid[row])
-    return
-
-
 def main()-> tuple:
     edge_set = create_edge_set("input_day_06.txt")
     id_set = find_all_unique_ids(edge_set)
