@@ -39,8 +39,6 @@ So, in this example, the `SHOVEL` is at `10185,13797`.
 
 As he hands you the document from the inside of his hat, the Elf warns you to be careful; there are a lot of extra unrelated instructions in there for non-shovel things. **What are the coordinates of the SHOVEL**?
 
-To begin, get your puzzle input.
-
 Answer: `11864, 12266`
 
 That's the right answer! You are ***one gold star*** closer to collecting the present supplies.
