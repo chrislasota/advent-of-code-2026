@@ -84,6 +84,7 @@ abcdeacbedccaedebcaecdebcaaccdebcdeaccdebbedeaccdeacbedeaccdceacbedeacc
 So, in this example, the password is `dceacbed`.
 
 Using the seed, password start, and password length given to you by the Elves, **what is the password**?
+
 Answer: `wmdjrpqjtwmqrptw`
 
 That's the right answer! You are ***one gold star*** closer to collecting the present supplies.
