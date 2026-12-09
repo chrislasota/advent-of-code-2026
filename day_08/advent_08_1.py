@@ -20,7 +20,7 @@ def get_parameters_from_file(filename: str) -> list:
     return [seed, password_start, password_length]
 
 
-def main()-> tuple:
+def main()-> str:
     parameters = get_parameters_from_file("input_day_08.txt")
     seed = parameters[0]
     password_start = parameters[1]
