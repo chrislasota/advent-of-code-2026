@@ -88,7 +88,7 @@ So given `N`, what now have to do is the following:
 1. Figure out the minimum number of iterations we must perform so that
    the working string reaches a minimum length of `2N-1`.
 2. Create the working string based on the answer to \#1
-3. Extract the substring of length `N-1` which begins at position `N`.
+3. Extract the substring of length `N` which begins at position `N`.
 4. Reverse this substring
 5. If the password is completely contained in this reversed substring
    then we figure out where it begins based on what we know already,
