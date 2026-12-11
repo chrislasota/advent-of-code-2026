@@ -119,4 +119,6 @@ LJLJL----J
 ```
 Deduce the shapes of as many damaged traces as you can on the soft serve machine's mainboard. **How many microseconds would it take to print a partially-repaired mainboard with as many traces as you can deduce?**
 
-Answer: ``
+Answer: `7900614718`
+
+That's the right answer! You are ***one gold star*** closer to collecting the present supplies.
