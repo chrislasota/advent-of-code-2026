@@ -2,9 +2,6 @@
 # Day 9 (Dec 9th)
 # Part 1
 
-import re
-
-
 def create_mainboard(filename: str) -> list:
     """Reads in the file containing the traces of the damaged
        mainboard and stores the traces in a grid.  To make
@@ -126,8 +123,8 @@ def main() -> int:
     grid = create_mainboard("input_day_09.txt")
     grid_columns = len(grid[0])
     grid_rows = len(grid)
-
-    print_mainboard(grid)  # show initial mainboard
+    print("Initial Mainboard:")
+    print_mainboard(grid)
     print(f"Mainboard width  : {grid_columns - 2}")
     print(f"Mainboard height : {grid_rows - 2}")
 
