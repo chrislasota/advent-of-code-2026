@@ -43,4 +43,6 @@ In the above example, running the logistics software on item number `2026` produ
 
 **What location ID does the logistics software report for item number `2026`?**
 
-Answer: ``
+Answer: `38347073`
+
+That's the right answer! You are ***one gold star*** closer to collecting the present supplies. 
